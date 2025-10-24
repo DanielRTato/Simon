@@ -38,6 +38,11 @@ android {
         compose = true
     }
 }
+dependencies {
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.8.7")
+    implementation("androidx.compose.runtime:runtime-livedata:1.7.3")
+}
+
 
 dependencies {
 
